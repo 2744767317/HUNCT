@@ -1,0 +1,36 @@
+{
+  "input": {
+    "mode": "raw",
+    "data_dir": "../data",
+    "raw_pattern": "%04d_average.raw"
+  },
+  "output": {
+    "result_json": "../dist/result_raw.json",
+    "points_csv": "../dist/points_raw.csv"
+  },
+  "detector": {
+    "rows": 0,
+    "cols": 0,
+    "du": 0.0,
+    "dv": 0.0
+  },
+  "acquisition": {
+    "projection_count": 0,
+    "angle_step_deg": 0.0,
+    "direction": 1
+  },
+  "phantom": {
+    "ball_count": 0,
+    "ball_spacing_mm": 0.0
+  },
+  "feature": {
+    "threshold": 0.1,
+    "median_pre_size": 5,
+    "median_binary_size": 3,
+    "top_mask_rows": 0,
+    "bottom_mask_rows": 0,
+    "min_component_area": 0,
+    "max_component_area": 0,
+    "column_outlier_tolerance": 0
+  }
+}

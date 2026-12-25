@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SystemPara>
+  <LINK>
+    <TCPIPAddress>127.0.0.1</TCPIPAddress>
+    <TCPPort>8888</TCPPort>
+    <RS232Port>COM1</RS232Port>
+  </LINK>
+  <ManualPara>
+    <CyclicCnt>10</CyclicCnt>
+    <ManualSpd>20.0</ManualSpd>
+  </ManualPara>
+  <SysPara>
+    <HomeMode>0</HomeMode>
+    <Unit>0</Unit>
+    <UpdateTick>200</UpdateTick>
+    <AppName>HNUCT</AppName>
+    <FloatLen>1</FloatLen>
+  </SysPara>
+</SystemPara>
